@@ -33,7 +33,7 @@
     .entry { grid-template-columns:1fr; }
     .entry.tight + .entry.tight { margin-top:12px; }
   }
-  @page { size:A4; margin:12mm 16mm; }
+  @page { size:A4; margin:10mm 16mm; }
   @media print {
     html { font-size:9.3pt; }
     body { font-size:9.3pt; line-height:1.36; }
@@ -42,7 +42,7 @@
     main { max-width:none; padding:0; }
     .screen { display:none; }
     header { padding-bottom:12px; }
-    section { margin-top:13px; }
+    section { margin-top:11px; }
     h2 { margin-bottom:6px; }
     li { margin-top:2px; }
     .entry { grid-template-columns:128px 1fr; gap:0 16px; break-inside:avoid; }
@@ -62,7 +62,7 @@
       <a href="https://www.linkedin.com/in/gonzalo-silberstein/">linkedin.com/in/gonzalo-silberstein</a>
       <a class="screen" href="CV_GonzaloSilberstein.pdf">Download PDF</a>
     </div>
-    <p class="profile">Machine learning engineer working on payment fraud prevention. At Mercado Libre since 2022, with a background in economics and commodity risk. Uruguayan and Polish (EU) citizen.</p>
+    <p class="profile">Machine learning engineer working on payment fraud prevention. At Mercado Libre since 2022, with a background in economics and commodity risk.</p>
   </header>
 
   <section>
@@ -83,7 +83,7 @@
         <ul>
           <li>Developed and deployed models that evaluate every payment on the platform and decide whether to approve it.</li>
           <li>Led the revenue project and a track to redefine how incoming payments are modeled.</li>
-          <li>Worked with Data Analytics and Data Engineering to solve fraud problems across countries.</li>
+          <li>Worked closely with Data Analytics and Data Engineering teams, forming strong squads to solve fraud-related problems.</li>
         </ul>
       </div>
     </div>
@@ -93,7 +93,7 @@
         <h3>Data Analyst, Mercado Libre <span>· Fraud Prevention</span></h3>
         <ul>
           <li>Built a feature selection routine that minimized the variables needed and suggested production rules meeting precision and recall targets.</li>
-          <li>Automated detection of ETL issues, with alerts and reports on deviations in product category metrics.</li>
+          <li>Automated ETL issue detection, with alerts on deviations in product category metrics.</li>
           <li>Tackled scalability challenges in customer service’s handling of fraudulent users.</li>
         </ul>
       </div>
@@ -124,7 +124,7 @@
     <div class="entry tight"><div class="when">Rust, Python</div><div><strong>Montevideo traffic simulator</strong> (in progress). Studies low-cost changes such as signal retiming, using city traffic counts and checked against real bus times.</div></div>
     <div class="entry tight"><div class="when">Python, PyTorch</div><div><strong>Elevator dispatch research.</strong> Compared policies from simple rules to predictive control and reinforcement learning; over 20 seeds, neither advanced method beat a cheap greedy rule.</div></div>
     <div class="entry tight"><div class="when">TypeScript</div><div><strong>Travel Price Index.</strong> Daily real exchange rates for 48 countries; 41 of the 42 compared with published indices correlate strongly.</div></div>
-    <div class="entry tight"><div class="when">Next.js, Postgres</div><div><strong><a href="https://gym-app-gamma-two.vercel.app/">WolfTracker</a>.</strong> Live web app for tracking gym routines, sessions and body metrics.</div></div>
+    <div class="entry tight"><div class="when">Next.js, Postgres</div><div><strong>WolfTracker.</strong> Web app for tracking gym routines, sessions and body metrics.</div></div>
   </section>
 
   <section>
@@ -132,20 +132,22 @@
     <div class="entry tight">
       <div class="when">Mar 2015 – Jan 2019</div>
       <div><h3>BSc Economics, Universidad de la República <span>· Uruguay</span></h3>
-      <p>Two exchange semesters at Universidad de Salamanca, Spain (2018), both on scholarship.</p></div>
+      <p>Two exchange semesters at Universidad de Salamanca, Spain (2018), on merit scholarships for academic performance, awarded to only one student in my class year.</p></div>
     </div>
   </section>
 
   <section>
     <h2>Selected courses</h2>
+    <div class="entry tight"><div class="when">2026</div><div>Introduction to Deep Learning (11-785), Carnegie Mellon University</div></div>
     <div class="entry tight"><div class="when">2023</div><div>Machine Learning Specialization, Stanford and DeepLearning.AI</div></div>
     <div class="entry tight"><div class="when">2021</div><div>Econometrics: Methods and Applications, Erasmus University Rotterdam</div></div>
   </section>
 
   <section>
     <h2>Skills and languages</h2>
-    <div class="entry tight"><div class="when">Programming</div><div>Python, SQL, R, MATLAB, C, Wolfram Mathematica</div></div>
-    <div class="entry tight"><div class="when">Machine learning</div><div>Supervised classification, embeddings, feature selection, model deployment</div></div>
+    <div class="entry tight"><div class="when">Programming</div><div>Python (PyTorch), SQL, Rust, TypeScript, R</div></div>
+    <div class="entry tight"><div class="when">Machine learning</div><div>Foundation models, embeddings, supervised models, full pipelines from training to serving</div></div>
+    <div class="entry tight"><div class="when">Deep learning</div><div>CNNs, RNNs, attention, transformers and LLMs, autoencoders, diffusion, GANs, GNNs</div></div>
     <div class="entry tight"><div class="when">Languages</div><div>Spanish (native), English (Cambridge Proficiency, 2014), Portuguese (intermediate)</div></div>
   </section>
 </main>
